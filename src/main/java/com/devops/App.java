@@ -8,6 +8,6 @@ public class App
 {
     public static void main( String[] args )
     {
-        System.out.println( "Login feature is under development!" );
+        System.out.println( "Payment feature is under development!" );
     }
 }
