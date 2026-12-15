@@ -1,0 +1,6 @@
+Application Monitoring Notes
+
+1. Monitor application availability.
+2. Check application logs.
+3. Monitor CPU and memory usage.
+4. Investigate application errors.
